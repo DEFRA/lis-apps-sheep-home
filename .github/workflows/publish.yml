@@ -17,5 +17,5 @@ permissions:
 jobs:
   publish:
     name: 'Publish'
-    uses: DEFRA/lis-github-actions/.github/workflows/container-publish.yml@0.11.1
+    uses: DEFRA/lis-github-actions/.github/workflows/container-publish.yml@0.11.6
     secrets: inherit
