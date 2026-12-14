@@ -18,7 +18,6 @@ export default defineConfig({
         'stylelint.config.js',
         'vitest.config.js',
         '.sonarlint',
-        'babel.config.cjs',
         'src/index.js',
         'src/config/**',
         'src/server/plugins/router.js'
