@@ -26,7 +26,7 @@
     "lint:js:fix": "eslint . --fix",
     "lint:scss": "stylelint \"src/**/*.scss\" --cache --cache-location .cache/stylelint --cache-strategy content --color --ignore-path .gitignore",
     "test": "vitest run",
-    "test:coverage": "vitest run --coverage --coverage.provider=istanbul --coverage.reporter=text --coverage.reporter=lcov --coverage.include=\"src/**/*.js\" --coverage.thresholds.statements=90 --coverage.thresholds.branches=90 --coverage.thresholds.functions=90 --coverage.thresholds.lines=90",
+    "test:coverage": "vitest run --coverage --coverage.provider=v8 --coverage.reporter=text --coverage.reporter=lcov --coverage.include=\"src/**/*.js\" --coverage.thresholds.statements=90 --coverage.thresholds.branches=90 --coverage.thresholds.functions=90 --coverage.thresholds.lines=90",
     "security-audit": "npm audit --audit-level=critical",
     "server:watch": "nodemon --inspect=0 --ext js,json --legacy-watch --watch ./src/server --watch ./src/config --env-file-if-exists=.env ./src",
     "server:debug": "nodemon --inspect-brk=0 --ext js,json --legacy-watch --watch ./src/server --watch ./src/config --env-file-if-exists=.env ./src",
@@ -66,10 +66,9 @@
     "eslint": "^9.0.0"
   },
   "devDependencies": {
-    "@babel/preset-env": "8.1.5",
     "@defra/hapi-connect": "1.0.3",
     "@defra/lis-infra-eslint-config": "^0.6.0",
-    "@vitest/coverage-istanbul": "^5.1.2",
+    "@vitest/coverage-v8": "^5.1.2",
     "cheerio": "1.2.0",
     "eslint": "^9.0.0",
     "husky": "9.1.7",
